@@ -1,0 +1,37 @@
+.page-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #43a047;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #2e7d32;
+}
+
+section {
+  background: #f3fff3;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #43a047;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+ul,
+ol {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+p {
+  line-height: 1.7;
+}
